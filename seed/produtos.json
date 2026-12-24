@@ -1,0 +1,478 @@
+[
+ {
+  "nome": "iPhone 18 Pro Max",
+  "categoria": "iPhone",
+  "destaque": true,
+  "cores": [
+   {
+    "nome": "Bordô",
+    "hex": "#5b2130"
+   },
+   {
+    "nome": "Glacial",
+    "hex": "#b9cbd8"
+   },
+   {
+    "nome": "Prateado",
+    "hex": "#dcdcda"
+   },
+   {
+    "nome": "Preto",
+    "hex": "#2b2c2f"
+   }
+  ],
+  "capacidades": [
+   "256 GB",
+   "512 GB",
+   "1 TB",
+   "2 TB"
+  ],
+  "chamada": "Tela de 6,9 polegadas e até 43 horas de vídeo por carga.",
+  "descricao": "O maior iPhone da linha Pro é para quem passa o dia no celular: assiste, edita, joga e ainda quer bateria no fim da noite.\n\nA câmera principal de 48 MP tem abertura variável, então dá para escolher entre fundo desfocado e cena inteira nítida na hora da foto. A teleobjetiva alcança 4x e 8x sem perder qualidade óptica.",
+  "specs": [
+   {
+    "nome": "Tela",
+    "valor": "OLED Super Retina XDR de 6,9 pol., 2868 x 1320 pixels, até 120 Hz"
+   },
+   {
+    "nome": "Chip",
+    "valor": "A20 Pro, CPU de 6 núcleos e GPU de 7 núcleos"
+   },
+   {
+    "nome": "Câmeras traseiras",
+    "valor": "Três de 48 MP: principal com abertura variável, ultra-angular e teleobjetiva"
+   },
+   {
+    "nome": "Câmera frontal",
+    "valor": "18 MP Center Stage"
+   },
+   {
+    "nome": "Bateria",
+    "valor": "Até 43 horas de reprodução de vídeo"
+   },
+   {
+    "nome": "Resistência",
+    "valor": "IP68: até 6 metros por 30 minutos"
+   },
+   {
+    "nome": "Conector",
+    "valor": "USB-C"
+   },
+   {
+    "nome": "Estrutura",
+    "valor": "Alumínio, com Ceramic Shield na frente e atrás"
+   },
+   {
+    "nome": "Tamanho",
+    "valor": "163,4 x 78,0 x 8,75 mm"
+   },
+   {
+    "nome": "Peso",
+    "valor": "249 g"
+   }
+  ],
+  "midia": [
+   {
+    "arquivo": "iphone-18-pro-max-bordo.webp",
+    "cor": "Bordô",
+    "legenda": "iPhone 18 Pro Max na cor bordô, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-max-frente.webp",
+    "legenda": "iPhone 18 Pro Max visto de outro ângulo, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-max-giro.mp4",
+    "capa": "iphone-18-pro-max-giro.webp",
+    "video": true,
+    "legenda": "iPhone 18 Pro Max girando, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-max-glacial.webp",
+    "cor": "Glacial",
+    "legenda": "iPhone 18 Pro Max na cor glacial, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-max-prateado.webp",
+    "cor": "Prateado",
+    "legenda": "iPhone 18 Pro Max na cor prateado, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-max-preto.webp",
+    "cor": "Preto",
+    "legenda": "iPhone 18 Pro Max na cor preto, imagem ilustrativa"
+   }
+  ]
+ },
+ {
+  "nome": "iPhone 18 Pro",
+  "categoria": "iPhone",
+  "destaque": true,
+  "cores": [
+   {
+    "nome": "Glacial",
+    "hex": "#b9cbd8"
+   },
+   {
+    "nome": "Bordô",
+    "hex": "#5b2130"
+   },
+   {
+    "nome": "Prateado",
+    "hex": "#dcdcda"
+   },
+   {
+    "nome": "Preto",
+    "hex": "#2b2c2f"
+   }
+  ],
+  "capacidades": [
+   "256 GB",
+   "512 GB",
+   "1 TB",
+   "2 TB"
+  ],
+  "chamada": "As mesmas câmeras do Pro Max em um corpo de 6,3 polegadas.",
+  "descricao": "Tudo o que o Pro Max faz com foto e vídeo, em um tamanho que fecha na mão e cabe no bolso da frente.\n\nUsa o mesmo chip A20 Pro e o mesmo conjunto de três câmeras de 48 MP. O que muda é o tamanho da tela e a bateria.",
+  "specs": [
+   {
+    "nome": "Tela",
+    "valor": "OLED Super Retina XDR de 6,3 pol., 2622 x 1206 pixels, até 120 Hz"
+   },
+   {
+    "nome": "Chip",
+    "valor": "A20 Pro, CPU de 6 núcleos e GPU de 7 núcleos"
+   },
+   {
+    "nome": "Câmeras traseiras",
+    "valor": "Três de 48 MP: principal com abertura variável, ultra-angular e teleobjetiva"
+   },
+   {
+    "nome": "Câmera frontal",
+    "valor": "18 MP Center Stage"
+   },
+   {
+    "nome": "Bateria",
+    "valor": "Até 34 horas de reprodução de vídeo"
+   },
+   {
+    "nome": "Resistência",
+    "valor": "IP68: até 6 metros por 30 minutos"
+   },
+   {
+    "nome": "Conector",
+    "valor": "USB-C"
+   },
+   {
+    "nome": "Estrutura",
+    "valor": "Alumínio, com Ceramic Shield na frente e atrás"
+   },
+   {
+    "nome": "Tamanho",
+    "valor": "150,0 x 71,9 x 8,75 mm"
+   },
+   {
+    "nome": "Peso",
+    "valor": "211 g"
+   }
+  ],
+  "midia": [
+   {
+    "arquivo": "iphone-18-pro-glacial.webp",
+    "cor": "Glacial",
+    "legenda": "iPhone 18 Pro na cor glacial, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-frente.webp",
+    "legenda": "iPhone 18 Pro visto de outro ângulo, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-bordo.webp",
+    "cor": "Bordô",
+    "legenda": "iPhone 18 Pro na cor bordô, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-prateado.webp",
+    "cor": "Prateado",
+    "legenda": "iPhone 18 Pro na cor prateado, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-18-pro-preto.webp",
+    "cor": "Preto",
+    "legenda": "iPhone 18 Pro na cor preto, imagem ilustrativa"
+   }
+  ]
+ },
+ {
+  "nome": "iPhone 17",
+  "categoria": "iPhone",
+  "cores": [
+   {
+    "nome": "Azul-névoa",
+    "hex": "#a9bfd6"
+   },
+   {
+    "nome": "Lavanda",
+    "hex": "#cfc3dd"
+   },
+   {
+    "nome": "Sálvia",
+    "hex": "#a9b793"
+   },
+   {
+    "nome": "Branco",
+    "hex": "#f1f0ec"
+   },
+   {
+    "nome": "Preto",
+    "hex": "#303236"
+   }
+  ],
+  "capacidades": [
+   "256 GB",
+   "512 GB"
+  ],
+  "chamada": "Leve, com tela de 120 Hz e câmera dupla de 48 MP.",
+  "descricao": "Para quem quer um iPhone atual sem precisar da linha Pro. A tela de 6,3 polegadas chega a 120 Hz, então a rolagem e os jogos ficam bem fluidos.\n\nSão duas câmeras de 48 MP atrás, principal e ultra-angular, e uma frontal de 18 MP que enquadra o grupo sozinha.",
+  "specs": [
+   {
+    "nome": "Tela",
+    "valor": "OLED Super Retina XDR de 6,3 pol., 2622 x 1206 pixels, até 120 Hz"
+   },
+   {
+    "nome": "Chip",
+    "valor": "A19, CPU de 6 núcleos e GPU de 5 núcleos"
+   },
+   {
+    "nome": "Câmeras traseiras",
+    "valor": "Duas de 48 MP: principal e ultra-angular"
+   },
+   {
+    "nome": "Câmera frontal",
+    "valor": "18 MP Center Stage"
+   },
+   {
+    "nome": "Bateria",
+    "valor": "Até 30 horas de reprodução de vídeo"
+   },
+   {
+    "nome": "Resistência",
+    "valor": "IP68: até 6 metros por 30 minutos"
+   },
+   {
+    "nome": "Conector",
+    "valor": "USB-C"
+   },
+   {
+    "nome": "Estrutura",
+    "valor": "Alumínio, com Ceramic Shield 2 na frente e vidro atrás"
+   },
+   {
+    "nome": "Tamanho",
+    "valor": "149,6 x 71,5 x 7,95 mm"
+   },
+   {
+    "nome": "Peso",
+    "valor": "177 g"
+   }
+  ],
+  "midia": [
+   {
+    "arquivo": "iphone-17-azul-nevoa.webp",
+    "cor": "Azul-névoa",
+    "legenda": "iPhone 17 na cor azul-névoa, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-17-frente.webp",
+    "legenda": "iPhone 17 visto de outro ângulo, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-17-lavanda.webp",
+    "cor": "Lavanda",
+    "legenda": "iPhone 17 na cor lavanda, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-17-salvia.webp",
+    "cor": "Sálvia",
+    "legenda": "iPhone 17 na cor sálvia, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-17-branco.webp",
+    "cor": "Branco",
+    "legenda": "iPhone 17 na cor branco, imagem ilustrativa"
+   },
+   {
+    "arquivo": "iphone-17-preto.webp",
+    "cor": "Preto",
+    "legenda": "iPhone 17 na cor preto, imagem ilustrativa"
+   }
+  ]
+ },
+ {
+  "nome": "MacBook Air 13 pol. (M5)",
+  "categoria": "Mac",
+  "cores": [
+   {
+    "nome": "Azul-céu",
+    "hex": "#c3d3df"
+   },
+   {
+    "nome": "Prateado",
+    "hex": "#dfe0e1"
+   },
+   {
+    "nome": "Estelar",
+    "hex": "#e6dccb"
+   },
+   {
+    "nome": "Meia-noite",
+    "hex": "#2b3340"
+   }
+  ],
+  "capacidades": [
+   "512 GB",
+   "1 TB"
+  ],
+  "chamada": "Pesa 1,23 kg e aguenta até 18 horas de vídeo.",
+  "descricao": "O Mac para levar todo dia: fino, leve e com bateria para um dia de aula ou de trabalho longe da tomada.\n\nO chip M5 dá conta de planilhas, reuniões, edição de fotos e vídeos do dia a dia. As versões mudam em memória e armazenamento, então confirme a configuração com a gente no WhatsApp.",
+  "specs": [
+   {
+    "nome": "Tela",
+    "valor": "Liquid Retina de 13,6 pol., 2560 x 1664 pixels, 500 nits"
+   },
+   {
+    "nome": "Chip",
+    "valor": "M5, CPU de 10 núcleos e GPU de 8 ou 10 núcleos"
+   },
+   {
+    "nome": "Memória",
+    "valor": "A partir de 16 GB"
+   },
+   {
+    "nome": "Bateria",
+    "valor": "Até 18 horas de streaming de vídeo"
+   },
+   {
+    "nome": "Câmera",
+    "valor": "12 MP Center Stage"
+   },
+   {
+    "nome": "Portas",
+    "valor": "Duas Thunderbolt 4 (USB-C), MagSafe 3 e fone de ouvido"
+   },
+   {
+    "nome": "Teclado",
+    "valor": "Retroiluminado, com Touch ID"
+   },
+   {
+    "nome": "Tamanho",
+    "valor": "30,41 x 21,5 x 1,13 cm"
+   },
+   {
+    "nome": "Peso",
+    "valor": "1,23 kg"
+   }
+  ],
+  "midia": [
+   {
+    "arquivo": "macbook-air-13-pol-m5-azul-ceu.webp",
+    "cor": "Azul-céu",
+    "legenda": "MacBook Air 13 pol. (M5) na cor azul-céu, imagem ilustrativa"
+   },
+   {
+    "arquivo": "macbook-air-13-pol-m5-frente.webp",
+    "legenda": "MacBook Air 13 pol. (M5) visto de outro ângulo, imagem ilustrativa"
+   },
+   {
+    "arquivo": "macbook-air-13-pol-m5-prateado.webp",
+    "cor": "Prateado",
+    "legenda": "MacBook Air 13 pol. (M5) na cor prateado, imagem ilustrativa"
+   },
+   {
+    "arquivo": "macbook-air-13-pol-m5-estelar.webp",
+    "cor": "Estelar",
+    "legenda": "MacBook Air 13 pol. (M5) na cor estelar, imagem ilustrativa"
+   },
+   {
+    "arquivo": "macbook-air-13-pol-m5-meia-noite.webp",
+    "cor": "Meia-noite",
+    "legenda": "MacBook Air 13 pol. (M5) na cor meia-noite, imagem ilustrativa"
+   }
+  ]
+ },
+ {
+  "nome": "MacBook Pro 14 pol. (M6)",
+  "categoria": "Mac",
+  "cores": [
+   {
+    "nome": "Preto-espacial",
+    "hex": "#38383b"
+   },
+   {
+    "nome": "Prateado",
+    "hex": "#dfe0e1"
+   }
+  ],
+  "capacidades": [
+   "1 TB",
+   "2 TB",
+   "4 TB"
+  ],
+  "chamada": "Tela XDR de 120 Hz e até 24 horas de vídeo por carga.",
+  "descricao": "Para quem edita vídeo, programa ou trabalha com imagem e precisa de uma tela em que possa confiar na cor.\n\nTem HDMI e leitor de cartão no próprio corpo, então dispensa adaptador no dia a dia. As versões mudam em memória e armazenamento, e a gente confirma a configuração com você no WhatsApp.",
+  "specs": [
+   {
+    "nome": "Tela",
+    "valor": "Liquid Retina XDR de 14,2 pol., 3024 x 1964 pixels, até 120 Hz"
+   },
+   {
+    "nome": "Chip",
+    "valor": "M6, CPU de 12 núcleos e GPU de 12 núcleos"
+   },
+   {
+    "nome": "Memória",
+    "valor": "A partir de 16 GB"
+   },
+   {
+    "nome": "Bateria",
+    "valor": "Até 24 horas de streaming de vídeo"
+   },
+   {
+    "nome": "Câmera",
+    "valor": "12 MP Center Stage"
+   },
+   {
+    "nome": "Portas",
+    "valor": "Três Thunderbolt 4 (USB-C), HDMI, cartão SDXC, MagSafe 3 e fone de ouvido"
+   },
+   {
+    "nome": "Teclado",
+    "valor": "Retroiluminado, com Touch ID"
+   },
+   {
+    "nome": "Tamanho",
+    "valor": "31,26 x 22,12 x 1,55 cm"
+   },
+   {
+    "nome": "Peso",
+    "valor": "1,55 kg"
+   }
+  ],
+  "midia": [
+   {
+    "arquivo": "macbook-pro-14-pol-m6-preto-espacial.webp",
+    "cor": "Preto-espacial",
+    "legenda": "MacBook Pro 14 pol. (M6) na cor preto-espacial, imagem ilustrativa"
+   },
+   {
+    "arquivo": "macbook-pro-14-pol-m6-frente.webp",
+    "legenda": "MacBook Pro 14 pol. (M6) visto de outro ângulo, imagem ilustrativa"
+   },
+   {
+    "arquivo": "macbook-pro-14-pol-m6-prateado.webp",
+    "cor": "Prateado",
+    "legenda": "MacBook Pro 14 pol. (M6) na cor prateado, imagem ilustrativa"
+   }
+  ]
+ }
+]
