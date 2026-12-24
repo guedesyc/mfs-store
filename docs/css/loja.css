@@ -32,7 +32,7 @@ p { margin: 0; text-wrap: pretty; } ul, ol { list-style: none; margin: 0; paddin
 .abertura { position: relative; min-height: min(780px, 100svh - 69px); display: flex; align-items: center; overflow: hidden; isolation: isolate; }
 .cena { position: absolute; inset: 0; z-index: -1; } .cena img, .cena video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .cena img, .cena video { object-position: 100% 50%; }
-.cena::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(11 14 20 / .88) 8%, rgb(11 14 20 / .5) 38%, transparent 58%); }
+.cena::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, var(--noite), transparent 18%), linear-gradient(90deg, rgb(11 14 20 / .88) 8%, rgb(11 14 20 / .5) 38%, transparent 58%); }
 .cena video { opacity: 0; transition: opacity .6s; } .cena video.pronto { opacity: 1; }
 .abertura h1 { font-size: clamp(2.3rem, 5vw, 4.4rem); max-width: 11em; } .abertura h1 span { color: var(--ouro); display: block; }
 .abertura .largo > p { margin: 22px 0 32px; max-width: 34ch; font-size: clamp(1.05rem, 1.4vw, 1.2rem); color: #cfd1d8; }
